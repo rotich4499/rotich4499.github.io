@@ -13,7 +13,7 @@ export default function Benzene() {
     <h1>Benzene: molecular gaps and fractional charge</h1>
     <p className="profile-status">Gas-phase C₆H₆ · SIESTA · PBE via LibXC · DZP</p>
     <p>This study compares the gap between molecular orbitals with gaps obtained from changes in total energy. Fractional-electron calculations show how the estimate depends on the charge interval used to probe the energy curve.</p>
-    <p className="profile-small-note">Results and original figures from my <a href="/presentations/benzene-gaps.pdf" target="_blank" rel="noreferrer">benzene presentation</a>, 28 September 2026. The calculations have not been rerun for this website.</p>
+    <p className="profile-small-note">Results and original figures from my <a href="/presentations/benzene-gaps.pdf" target="_blank" rel="noreferrer">benzene presentation</a>, 28 September 2026. The figures and numerical values are from my calculations presented on that date.</p>
     <ElectronicProjects active="/projects/benzene" />
 
     <h2>Calculation setup</h2>

@@ -1,0 +1,48 @@
+{
+  "title": "Selected spinel-oxide OER descriptors",
+  "source": {
+    "author": "Charles Kipchumba Rotich",
+    "title": "First-Principles Investigation of CoMn2O4 and CuCo2O4 Spinel Oxides for Photocatalytic Water Splitting",
+    "date": "September 2026",
+    "tables": [
+      "5.1 (printed p. 49)",
+      "5.11 (printed p. 73)",
+      "6.1 (printed p. 79)"
+    ],
+    "method": "Spin-polarised GGA-PBE; computational hydrogen electrode; pH 0 and 14",
+    "status": "Thesis calculations, not experimental measurements"
+  },
+  "surfaces": [
+    {
+      "material": "CuCo2O4",
+      "surface": "(100) Co-O",
+      "label": "CuCo₂O₄ (100), Co–O",
+      "overpotential_V": 0.391,
+      "onset_SHE_pH0_V": 1.621,
+      "onset_SHE_pH14_V": 0.793,
+      "potential_determining_step": "OOH* formation (Step C)"
+    },
+    {
+      "material": "CuCo2O4",
+      "surface": "(100) Cu",
+      "label": "CuCo₂O₄ (100), Cu",
+      "overpotential_V": 0.79,
+      "onset_SHE_pH0_V": 2.02,
+      "onset_SHE_pH14_V": 1.19,
+      "potential_determining_step": "OH* deprotonation to O* (Step B)"
+    },
+    {
+      "material": "CoMn2O4",
+      "surface": "(110) Co",
+      "label": "CoMn₂O₄ (110), Co",
+      "overpotential_V": 1.02,
+      "onset_SHE_pH0_V": 2.25,
+      "onset_SHE_pH14_V": 1.42,
+      "potential_determining_step": "O2 release and site regeneration (Step D)"
+    }
+  ],
+  "limitations": [
+    "Theoretical thermodynamic overpotentials within the stated GGA-PBE/CHE models; not measured activity or calculated activation barriers.",
+    "The CCO FM and FiM energies differ by 0.000004 eV per simulation cell; the numerical difference does not resolve a physical preference between them."
+  ]
+}

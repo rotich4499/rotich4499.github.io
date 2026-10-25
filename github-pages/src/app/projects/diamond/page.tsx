@@ -13,7 +13,7 @@ export default function Diamond() {
     <h1>Diamond: electronic structure and fractional charge</h1>
     <p className="profile-status">Elemental carbon · PBEsol · DZP</p>
     <p>Diamond provides the carbon comparison in my study of electronic gaps and fractional-charge curvature. Silicon and diamond share the same structural family, while the calculations give very different gap scales.</p>
-    <p className="profile-small-note">Results and original figures from my <a href="/presentations/silicon-diamond-gaps.pdf" target="_blank" rel="noreferrer">silicon and diamond presentation</a>, 14 October 2026. The values are reported presentation results; the calculations have not been rerun for this website.</p>
+    <p className="profile-small-note">Results and original figures from my <a href="/presentations/silicon-diamond-gaps.pdf" target="_blank" rel="noreferrer">silicon and diamond presentation</a>, 14 October 2026. The figures and numerical values are from my calculations presented on that date.</p>
     <ElectronicProjects active="/projects/diamond" />
 
     <h2>Calculation setup</h2>

@@ -1,0 +1,150 @@
+{
+  "name": "Charles Kipchumba Rotich",
+  "headline": "Computational Materials and Condensed Matter Physics",
+  "location": "Santander, Spain",
+  "email": "rotich4499@gmail.com",
+  "website": "https://rotich4499.github.io/",
+  "github": "https://github.com/rotich4499",
+  "linkedin": "https://www.linkedin.com/in/charles-rotich-a2694422b",
+  "summary": "MSc Physics researcher using density functional theory and molecular dynamics to study electronic structure, magnetic configurations, oxide surfaces and the mechanical response of materials. Experienced with VASP, Quantum ESPRESSO, SIESTA, Python and Linux/HPC workflows. Currently investigating electronic gaps and developing phonon and dielectric-response workflows during an Erasmus+ research exchange at the University of Cantabria.",
+  "education": [
+    {
+      "title": "MSc Physics (Materials Science)",
+      "institution": "The Technical University of Kenya, Kenya",
+      "date": "2023 - Present",
+      "details": "Registered in 2023; degree in progress."
+    },
+    {
+      "title": "BTech Technical and Applied Physics",
+      "institution": "The Technical University of Kenya, Kenya",
+      "date": "2017 - 2022",
+      "details": "First Class Honours; materials science and computational physics."
+    }
+  ],
+  "projects": [
+    {
+      "id": "spinel-oxides",
+      "title": "MSc research: Spinel-oxide surfaces, magnetism and OER energetics",
+      "date": "MSc research",
+      "status": "Selected calculations completed; MSc in progress",
+      "bullets": [
+        "Investigated CoMn₂O₄ and CuCo₂O₄ using VASP and Quantum ESPRESSO, comparing magnetic configurations and converged bulk and surface models.",
+        "Screened surface terminations and adsorption sites; evaluated O*, OH* and OOH* energetics and computational-hydrogen-electrode free-energy pathways at pH 0 and 14.",
+        "Obtained theoretical OER overpotentials of 0.391 V on Co–O-terminated CuCo₂O₄ (100), 0.79 V on its Cu termination and 1.02 V on Co-terminated CoMn₂O₄ (110), showing the importance of surface termination."
+      ]
+    },
+    {
+      "id": "niobium-nitride",
+      "title": "BTech project: Temperature and intrinsic-defect effects in NbN",
+      "date": "September 2021",
+      "status": "Undergraduate research",
+      "bullets": [
+        "Studied pristine and nitrogen-deficient rock-salt NbN using Quantum ESPRESSO, molecular dynamics, AiiDA/ASE and Birch–Murnaghan equation-of-state fitting.",
+        "Compared the pristine 0 K bulk modulus of 290.5 GPa with 270.3–275.6 GPa for the studied defective and thermally relaxed structures at 400–850 K."
+      ]
+    }
+  ],
+  "exchange": {
+    "title": "Erasmus+ KA171 Research Exchange",
+    "institution": "University of Cantabria, Santander, Spain",
+    "date": "2026 - 2027",
+    "bullets": [
+      "Investigating electronic gaps and charge localisation in silicon and benzene using SIESTA; comparing Kohn–Sham, integer ΔSCF and fractional-electron estimates.",
+      "Developing phonon and dielectric-response workflows for silicon and BaTiO₃ (ongoing work)."
+    ]
+  },
+  "experience": [
+    {
+      "title": "Graduate Research Assistant",
+      "institution": "The Technical University of Kenya, Nairobi",
+      "date": "Jul 2025 - Aug 2026",
+      "bullets": [
+        "Performed first-principles calculations of oxide surfaces, including slab convergence, surface stability and adsorption energetics.",
+        "Analysed simulation outputs and supported research workflows on Linux/HPC systems."
+      ]
+    },
+    {
+      "title": "Researcher (Internship)",
+      "institution": "Kenya Education Network Trust (KENET), Nairobi / Remote",
+      "date": "Apr 2023 - Jul 2025",
+      "bullets": [
+        "Tested and developed use cases for the KENET Research Cloud platform; supported researchers using shared computing resources."
+      ]
+    },
+    {
+      "title": "Research Physicist (Internship)",
+      "institution": "TUK Material Modelling Team, Nairobi",
+      "date": "Apr 2023 - Jul 2025",
+      "bullets": [
+        "Investigated mechanical, electronic and optical properties with SIESTA and Quantum ESPRESSO; guided students through simulation workflows and presented research."
+      ]
+    },
+    {
+      "title": "Physicist (Attachment / Internship)",
+      "institution": "Materials Testing and Research Division, Nairobi",
+      "date": "Jan 2022 - May 2022",
+      "bullets": [
+        "Performed radiographic, ultrasonic and visual inspections and hardness, impact and tensile testing; contributed to rebar-detector calibration instrumentation."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "title": "Electronic structure",
+      "detail": "VASP, Quantum ESPRESSO, SIESTA, ABINIT; DFT and DFT+U; magnetic configurations; bands and DOS/PDOS."
+    },
+    {
+      "title": "Surfaces and reactions",
+      "detail": "Slab construction and convergence; surface and adsorption energies; computational hydrogen electrode; OER free-energy diagrams."
+    },
+    {
+      "title": "Atomistic methods",
+      "detail": "Structural relaxation, vacancy models, molecular dynamics and equation-of-state fitting."
+    },
+    {
+      "title": "Programming and analysis",
+      "detail": "Python, Bash, C++, SQL; scientific data analysis and visualisation."
+    },
+    {
+      "title": "Research computing",
+      "detail": "Linux, SSH, MPI, Slurm, HPC and research-cloud workflows."
+    },
+    {
+      "title": "Workflow tools",
+      "detail": "AiiDA, ASE, VASPKIT and Wannier90."
+    }
+  ],
+  "training": [
+    {
+      "title": "APhRICA Advanced Physics Training",
+      "detail": "University of Rwanda / ICTP-EAIFR, Kigali; participation across two years. Detailed coursework in quantum mechanics and many-body theory taught by Professor Andrea Marini."
+    },
+    {
+      "title": "ICTP Physics Without Frontiers DFT Workshop",
+      "detail": "Nairobi, 2025; density functional theory fundamentals."
+    },
+    {
+      "title": "DFT School, Catholic University of Eastern Africa",
+      "detail": "2024; first-principles methods and electronic-structure calculations."
+    },
+    {
+      "title": "Data Science Africa",
+      "detail": "Dedan Kimathi University of Technology, Nyeri, 2024; scientific data analysis."
+    },
+    {
+      "title": "ALX AI Career Essentials",
+      "detail": "Applied artificial intelligence and professional development."
+    }
+  ],
+  "interests": "Electronic structure and magnetism; charge localisation and electronic gaps; defects and thermal/mechanical response; surface interactions and energy conversion.",
+  "resources": [
+    {
+      "title": "Research project figures and results",
+      "href": "https://rotich4499.github.io/projects/"
+    },
+    {
+      "title": "SIESTA installation, SCF and relaxation learning resources",
+      "href": "https://github.com/rotich4499/computational-materials-learning"
+    }
+  ]
+}

@@ -1,20 +1,37 @@
 import type { Metadata } from "next";
 import { ProfileLayout } from "@/components/profile-layout";
+import profile from "@/lib/profile.json";
 
-export const metadata: Metadata = { title: "Research | Charles Rotich", description: "Electronic structure and fractional-charge gaps in silicon, diamond and benzene; band-gap formation in perovskites; spinel oxide photocatalysis; and mechanical properties of niobium nitride." };
+export const metadata: Metadata = { title: "Research | Charles Rotich", description: "Computational materials and condensed-matter research: oxide surfaces, magnetism, electronic gaps, atomistic dynamics, and ongoing phonon and dielectric-response workflows." };
 
 export default function Research() {
-  return <ProfileLayout active="/research"><h1>Research</h1><p>My research uses density functional theory to connect atomic structure with the properties and activity of functional materials.</p>
-    <h2>Electronic structure and band gaps</h2>
-    <h3>Silicon, diamond and benzene</h3><p>I study electronic states through band structures, total density of states (DOS) and projected density of states (PDOS), using the projections to identify the contributions of particular atoms and orbitals. My gap studies compare neutral-state eigenvalue gaps with integer and fractional-charge total-energy estimates.</p><p>The <a href="/projects/silicon">silicon study</a> includes band structures, charge-step scans and a supercell-size comparison. The <a href="/projects/diamond">carbon diamond study</a> provides a PBEsol comparison within the same structural family. For <a href="/projects/benzene">benzene</a>, I compare the HOMO–LUMO gap with fixed-geometry ΔSCF and fractional-charge estimates. Each page includes the relevant original figures and results from my presentations.</p>
-    <h3>Why can an insulating perovskite appear metallic in a DFT calculation?</h3><p className="profile-status">Ongoing investigation</p><p>I investigate the origin of band gaps in perovskite oxides: why a calculation constrained to an oversimplified structural or magnetic description can predict a metal, and how allowing appropriate symmetry breaking can reveal an insulating state. My focus is on the roles of atomic structure, spin arrangements and orbital character, examined through band structures and DOS/PDOS.</p><p className="profile-small-note">Background reading: Varignon, Bibes and Zunger, <a href="https://doi.org/10.1038/s41467-019-09698-6" target="_blank" rel="noreferrer">Origin of band gaps in 3d perovskite oxides</a>, Nature Communications 10, 1658 (2019).</p>
-    <h2>MSc research project</h2><h3>First-Principles Investigation of Electronic, Optical, Redox Properties of Spinel Oxides CoMn₂O₄ and CuCo₂O₄ for Photocatalytic Water Splitting</h3><p className="profile-status">Research in progress · The Technical University of Kenya</p>
-    <p>This comparative study examines how bulk and surface properties influence the potential of two spinel oxides for photocatalytic water splitting. The work combines structural and electronic calculations with optical response and oxygen-evolution reaction energetics.</p>
-    <h3>Questions I investigate</h3><ul><li>How do structure and magnetic ordering affect the stability and electronic properties of the oxides?</li><li>How do optical response and band-edge alignment relate to water-splitting applications?</li><li>Which surface terminations and adsorption pathways influence oxygen-evolution activity?</li></ul>
-    <h3>Computational approach</h3><p>I use VASP and Quantum ESPRESSO to study bulk stability, electronic structure, optical response, surface stability, and adsorption of O*, OH*, OOH* and H₂O. Computational hydrogen electrode concepts connect adsorption energetics to reaction free-energy pathways and catalytic overpotential.</p>
-    <h2>Bachelor’s research project</h2><h3>Effects of Temperature and Intrinsic Structural Defects on Mechanical Properties of Niobium Nitride</h3><p className="profile-status">Bachelor of Technology final-year project · The Technical University of Kenya · September 2021</p><p>I used Quantum ESPRESSO calculations and molecular dynamics to investigate the bulk modulus of rock-salt NbN, comparing a pristine crystal with a nitrogen-vacancy supercell and structures relaxed at different temperatures. The workflow included convergence tests, structural relaxation and Birch–Murnaghan equation-of-state fitting.</p><p><a href="/projects/niobium-nitride">Read the project and calculation workflow</a>.</p>
-    <h2>Broader interests</h2><dl className="profile-description-list"><div><dt>First-principles modelling</dt><dd>Structure, magnetism, electronic states and thermodynamic stability in materials.</dd></div><div><dt>Mechanical properties</dt><dd>Bulk modulus, equation-of-state fitting and the effects of temperature and vacancy defects.</dd></div><div><dt>Surfaces and catalysis</dt><dd>Atomic-scale surface structure, adsorption energies and reaction pathways.</dd></div><div><dt>Scientific computing</dt><dd>Reproducible simulation workflows, Linux/HPC environments and research computing support.</dd></div></dl>
-    <h2>Research software</h2><p>I also develop <a href="/projects/aiida-mechanical-workflows">AiiDA workflows for mechanical properties</a>, using Quantum ESPRESSO, ASE and Python to organise equation-of-state scans and explore elastic-response calculations. The public elastic-constant workflow is an early prototype.</p>
-    <p><a href="/projects">Project files and worked examples</a> are collected separately. For an introductory workflow, visit <a href="/learn/siesta">Learn SIESTA</a>.</p>
+  return <ProfileLayout active="/research"><h1>Research</h1>
+    <p>My research uses first-principles and atomistic simulations to connect local structure with electronic, magnetic, surface and mechanical properties.</p>
+    <h2>MSc research: spinel oxides and oxygen evolution</h2>
+    <p className="profile-status">The Technical University of Kenya · Selected calculations completed; MSc in progress</p>
+    <p>I investigate CoMn₂O₄ and CuCo₂O₄ for photocatalytic water-splitting applications, with a focus on magnetic configurations, surface stability, adsorption and oxygen-evolution reaction (OER) thermodynamics.</p>
+    <p>My work includes magnetic-state comparisons, slab construction and thickness convergence, adsorption-site screening, and computational-hydrogen-electrode free-energy analysis at pH 0 and 14. Among the screened GGA-PBE models, Co–O-terminated CuCo₂O₄ (100) gives the lowest theoretical OER overpotential, 0.391 V.</p>
+    <p><a href="/projects/spinel-oxides">Read the project, selected results and original thesis figures</a>.</p>
+    <h2 id="cantabria">Current research exchange at Cantabria</h2>
+    <p className="profile-status">{profile.exchange.title} · {profile.exchange.institution} · {profile.exchange.date}</p>
+    <h3>Electronic gaps and fractional charge</h3>
+    <p>I use SIESTA to investigate electronic gaps in silicon and benzene, comparing Kohn–Sham eigenvalue gaps with integer and fractional-electron total-energy estimates. These studies motivate questions about charge localisation, delocalisation and the effect of the simulation-cell size.</p>
+    <p><a href="/projects/silicon">Silicon: band gaps and cell size</a> · <a href="/projects/diamond">Diamond: electronic structure</a> · <a href="/projects/benzene">Benzene: molecular gaps</a></p>
+    <h3>Phonons and dielectric response</h3>
+    <p className="profile-status">Workflows in development</p>
+    <p>I am developing phonon and dielectric-response workflows for silicon and BaTiO₃. This ongoing work extends my numerical experience toward lattice dynamics and the response of materials to electric fields.</p>
+    <h2>Undergraduate research: temperature and vacancy defects in NbN</h2>
+    <p className="profile-status">Bachelor of Technology final-year project · September 2021</p>
+    <p>I used Quantum ESPRESSO, molecular dynamics and Birch–Murnaghan fitting to compare pristine, nitrogen-deficient and thermally relaxed rock-salt NbN. The project examined how the modelled structures differ in equilibrium properties and bulk modulus.</p>
+    <p><a href="/projects/niobium-nitride">Project workflow and reported bulk moduli</a>.</p>
+    <h2>Further research interests</h2>
+    <h3>Band-gap formation in perovskite oxides</h3>
+    <p>I investigate why an oversimplified structural or magnetic description can predict a metal for an insulating perovskite, and how allowing appropriate symmetry breaking changes the electronic states. Band structures and DOS/PDOS help identify the atomic and orbital contributions.</p>
+    <p className="profile-small-note">Background reading: Varignon, Bibes and Zunger, <a href="https://doi.org/10.1038/s41467-019-09698-6" target="_blank" rel="noreferrer">Origin of band gaps in 3d perovskite oxides</a>, Nature Communications 10, 1658 (2019).</p>
+    <h3>Magnetism, atomistic dynamics and many-body physics</h3>
+    <p>My DFT and molecular-dynamics experience motivates further research into magnetic order, defects and thermal or mechanical response. During APhRICA training at the University of Rwanda / ICTP-EAIFR, I completed detailed coursework in quantum mechanics and many-body theory taught by Professor Andrea Marini.</p>
+    <h2>Research software and teaching</h2>
+    <p>I develop <a href="/projects/aiida-mechanical-workflows">AiiDA workflows for mechanical properties</a> using Quantum ESPRESSO, ASE and Python. The public elastic-constant workflow is an early prototype with numerical validation pending.</p>
+    <p>For an introductory workflow with calculation files and reference outputs, visit <a href="/learn/siesta">Learn SIESTA</a>.</p>
   </ProfileLayout>;
 }

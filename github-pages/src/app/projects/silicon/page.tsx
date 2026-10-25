@@ -13,7 +13,7 @@ export default function Silicon() {
     <h1>Silicon: band gaps and fractional charge</h1>
     <p className="profile-status">PBEsol · DZP · Silicon in the diamond structure</p>
     <p>This study compares a band-structure gap with gaps calculated from total-energy changes when electrons are added or removed. Silicon also provides a way to examine how the result changes with the charge step and the size of the simulation cell.</p>
-    <p className="profile-small-note">Results and original figures from my <a href="/presentations/silicon-diamond-gaps.pdf" target="_blank" rel="noreferrer">silicon and diamond presentation</a>, 14 October 2026. These are reported calculation results; the calculations have not been rerun for this website.</p>
+    <p className="profile-small-note">Results and original figures from my <a href="/presentations/silicon-diamond-gaps.pdf" target="_blank" rel="noreferrer">silicon and diamond presentation</a>, 14 October 2026. The figures and numerical values are from my calculations presented on that date.</p>
     <ElectronicProjects active="/projects/silicon" />
 
     <h2>Calculation setup</h2>

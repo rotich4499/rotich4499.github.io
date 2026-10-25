@@ -7,6 +7,7 @@ import * as Home from "./app/page";
 import * as About from "./app/about/page";
 import * as Research from "./app/research/page";
 import * as Projects from "./app/projects/page";
+import * as SpinelOxides from "./app/projects/spinel-oxides/page";
 import * as NiobiumNitride from "./app/projects/niobium-nitride/page";
 import * as MechanicalWorkflows from "./app/projects/aiida-mechanical-workflows/page";
 import * as Silicon from "./app/projects/silicon/page";
@@ -41,6 +42,7 @@ export async function renderPages(assets: Assets) {
     { route: "/about", module: About },
     { route: "/research", module: Research },
     { route: "/projects", module: Projects },
+    { route: "/projects/spinel-oxides", module: SpinelOxides },
     { route: "/projects/niobium-nitride", module: NiobiumNitride },
     { route: "/projects/aiida-mechanical-workflows", module: MechanicalWorkflows },
     { route: "/projects/silicon", module: Silicon },

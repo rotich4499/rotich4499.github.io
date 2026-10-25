@@ -18,6 +18,10 @@
       "title": "Projects | Charles Rotich"
     },
     {
+      "route": "/projects/spinel-oxides",
+      "title": "Spinel oxides: surfaces, magnetism and OER | Charles Rotich"
+    },
+    {
       "route": "/projects/niobium-nitride",
       "title": "Niobium nitride bachelor’s project | Charles Rotich"
     },
@@ -39,7 +43,7 @@
     },
     {
       "route": "/cv",
-      "title": "CV | Charles Rotich"
+      "title": "CV | Charles Kipchumba Rotich"
     },
     {
       "route": "/contact",

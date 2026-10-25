@@ -1,17 +1,20 @@
 import type { Metadata } from "next";
 import { ProfileLayout } from "@/components/profile-layout";
+import profile from "@/lib/profile.json";
 
-export const metadata: Metadata = { title: "About | Charles Rotich", description: "Charles Rotich's background in computational physics, materials science, research computing and materials testing." };
+export const metadata: Metadata = { title: "About | Charles Rotich", description: "Charles Kipchumba Rotich's background in computational materials physics, atomistic simulation, research computing and materials testing." };
 
 export default function About() {
   return <ProfileLayout active="/about"><h1>About</h1>
-    <p>I am Charles Kipchumba Rotich, a Kenyan computational physicist working in materials science. I am pursuing an MSc in Physics at The Technical University of Kenya, where I served as a Graduate Research Assistant from July 2025 to August 2026.</p>
-    <p>My current research examines CoMn₂O₄ and CuCo₂O₄ spinel oxides for photocatalytic water splitting. I am undertaking a five-month Erasmus+ KA171 research exchange at the University of Cantabria in Santander, Spain.</p>
-    <h2>Background</h2><p>I graduated from The Technical University of Kenya in 2022 with a Bachelor of Technology in Technical and Applied Physics, earning First Class Honours. My specialisation included materials science and computational physics.</p>
-    <p>My <a href="/projects/niobium-nitride">bachelor’s final-year project</a> studied the effects of temperature and intrinsic structural defects on the mechanical properties of niobium nitride, using first-principles calculations and molecular dynamics.</p>
-    <p>My experience includes computational materials modelling with the TUK Material Modelling Team, research-cloud workflows at KENET, and destructive and non-destructive materials testing at the Materials Testing and Research Division. I have also guided students through electronic-structure simulation workflows.</p>
-    <h2>Scientific training</h2><p>I have participated in APhRICA advanced physics training at the University of Rwanda / ICTP-EAIFR over two years, alongside the ICTP Physics Without Frontiers workshop in Nairobi, the CUEA DFT School and Data Science Africa at Dedan Kimathi University of Technology in Nyeri.</p>
-    <h2>Tools I use</h2><p>VASP, Quantum ESPRESSO, SIESTA, ABINIT, Python and Linux-based high-performance computing environments. My work also involves MPI, Slurm and scientific data analysis.</p>
-    <h2>Sharing the workflow</h2><p>I am developing <a href="/learn/siesta">step-by-step learning resources</a> so students and researchers can understand the methods, inspect the files and reproduce the calculations for themselves.</p><p><a href="/cv">View my CV</a> for the full education, experience and training record.</p>
+    <p>I am {profile.name}, a Kenyan computational physicist working in materials and condensed-matter physics. I am pursuing an MSc in Physics at The Technical University of Kenya, registered in 2023, and currently undertaking an Erasmus+ research exchange at the University of Cantabria in Santander, Spain.</p>
+    <p>My research connects electronic structure, magnetic configurations, surface reactions and atomistic dynamics. I use density functional theory, molecular dynamics and Python/Linux workflows to build models, assess convergence and interpret calculated properties.</p>
+    <h2>Research background</h2>
+    <p>My <a href="/projects/spinel-oxides">MSc project</a> investigates CoMn₂O₄ and CuCo₂O₄, with selected calculations of magnetic order, surface stability, adsorption and oxygen-evolution free energies. At Cantabria I study electronic gaps in silicon and benzene and develop phonon and dielectric-response workflows.</p>
+    <p>I graduated from The Technical University of Kenya in 2022 with a Bachelor of Technology in Technical and Applied Physics and First Class Honours. My separate <a href="/projects/niobium-nitride">undergraduate project</a> studied temperature and nitrogen-vacancy effects on the mechanical properties of NbN.</p>
+    <h2>Research and technical experience</h2>
+    <p>I served as a Graduate Research Assistant at TUK from July 2025 to August 2026. My experience also includes research-cloud workflows at KENET and computational materials modelling with the TUK Material Modelling Team, both from April 2023 to July 2025, and materials testing at the Materials Testing and Research Division from January to May 2022.</p>
+    <h2>Scientific training</h2>
+    <p>I participated in APhRICA advanced physics training at the University of Rwanda / ICTP-EAIFR across two years, including detailed quantum-mechanics and many-body-theory coursework taught by Professor Andrea Marini. Other training includes the ICTP Physics Without Frontiers DFT workshop in Nairobi, the CUEA DFT School, and Data Science Africa at Dedan Kimathi University of Technology in Nyeri.</p>
+    <h2>Sharing the workflow</h2><p>I develop <a href="/learn/siesta">step-by-step learning resources</a> so students and researchers can inspect inputs, understand numerical choices and follow the calculations. My <a href="/cv">CV</a> collects the research, experience and training record, with links to the project material.</p>
   </ProfileLayout>;
 }

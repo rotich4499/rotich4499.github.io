@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Charles Kipchumba Rotich | Computational Materials Researcher",
-  description: "Charles Kipchumba Rotich is a materials scientist using first-principles calculations to study functional oxides for clean-energy applications.",
+  description: "Charles Kipchumba Rotich studies electronic structure, magnetism, oxide surfaces and materials response using first-principles calculations and molecular dynamics.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",

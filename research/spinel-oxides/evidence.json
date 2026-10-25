@@ -1,0 +1,23 @@
+{
+  "source_title": "First-Principles Investigation of CoMn2O4 and CuCo2O4 Spinel Oxides for Photocatalytic Water Splitting",
+  "source_author": "Charles Kipchumba Rotich",
+  "source_date": "September 2026",
+  "original_thesis_sha256": "9384fe4de2c4d22461002581dc301a1cf5213e03b3c56351d43ac33b1a61293b",
+  "assets": [
+    {
+      "path": "/research/spinel-oxides/overpotential-comparison.png",
+      "source": "Thesis Table 5.11, printed p. 73; plotted from results.json",
+      "sha256": "7ea9274f4ee754b42fd0159d00d839cc568e4f2c916c1aa92152fc2b46d09a39"
+    },
+    {
+      "path": "/research/spinel-oxides/cco-co-o-ph0.png",
+      "source": "Thesis Figure 5.15, printed p. 69; pH 0; original embedded image",
+      "sha256": "0fbab49b0598d7de521b88f0fdb02851b20de4fb7f4cb372b7f92b16647afbc2"
+    },
+    {
+      "path": "/research/spinel-oxides/cco-co-o-ph14.png",
+      "source": "Thesis Figure 5.15, printed p. 69; pH 14; original embedded image",
+      "sha256": "590a9e250bef6f1c968a6dec85330320391a65114bb80749ebb1e2492e9ab25f"
+    }
+  ]
+}
