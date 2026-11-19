@@ -1,3 +1,4 @@
+import { tutorials } from "@/lib/learning/tutorials";
 import type { Metadata } from "next";
 import { BookOpen, Terminal, Download, Atom } from "lucide-react";
 import course from "@/lib/learning/course.json";
@@ -24,6 +25,14 @@ export default function CourseHome() {
     <section className="course-lessons"><div className="course-section-heading"><div><p className="course-small-label">Your learning path</p><h2>Build. Calculate. Understand.</h2></div><p>Follow the sequence, or open the step you need.</p></div>
       <div className="course-lesson-grid">{course.lessons.map((lesson,index)=>
         <a href={`/learn/siesta/${lesson.slug}`} className="course-lesson-card" key={lesson.slug}><div><span className="course-lesson-number">{String(index+1).padStart(2,"0")}</span><span>{lesson.category} · {lesson.readingMinutes} min read</span></div><h3>{lesson.title}</h3><p>{lesson.summary}</p><span className="course-open-label">Open lesson</span></a>
+      )}</div>
+    </section>
+    <section id="tutorials" className="course-lessons" aria-labelledby="tutorials-heading">
+      <div className="course-section-heading"><h2 id="tutorials-heading">Computational Materials Tutorials</h2></div>
+      <div className="course-lesson-grid">{tutorials.map(({ slug, category, title, summary }) =>
+        <a href={`/learn/tutorials/${slug}`} className="course-lesson-card" key={slug}>
+          <div><span>{category}</span></div><h3>{title}</h3><p>{summary}</p>
+        </a>
       )}</div>
     </section>
     <section className="course-evidence"><div><p className="course-small-label">Learn from real evidence</p><h2>Every result has<br />a file behind it.</h2><p>Inspect the original runs, follow the calculation choices, and download the complete course for your own workstation.</p></div>

@@ -74,7 +74,7 @@ assert 'Page not found' in (OUTPUT / '404.html').read_text()
 assert not (OUTPUT / 'research/Charles_Rotich_NbN_Bachelor_Project.pdf').exists()
 assert not any('bachelor' in p.name.lower() and p.suffix == '.pdf' for p in OUTPUT.rglob('*'))
 assert (OUTPUT / 'Charles_Rotich_Academic_CV.pdf').read_bytes() == (ROOT / 'src/public/Charles_Rotich_Academic_CV.pdf').read_bytes()
-assert len(build['routes']) == 22
+assert len(build['routes']) == 25
 presentation_sources = json.loads((OUTPUT / 'presentations/source-manifest.json').read_text())
 for source in presentation_sources['presentations'] + presentation_sources['figures']:
     content = (OUTPUT / source['path'].lstrip('/')).read_bytes()

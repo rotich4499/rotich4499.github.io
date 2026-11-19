@@ -18,6 +18,8 @@ import * as Contact from "./app/contact/page";
 import * as CourseHome from "./app/learn/siesta/page";
 import * as Downloads from "./app/learn/siesta/downloads/page";
 import * as Lesson from "./app/learn/siesta/[slug]/page";
+import * as Tutorial from "./app/learn/tutorials/[slug]/page";
+import { tutorials } from "./lib/learning/tutorials";
 import course from "./lib/learning/course.json";
 
 const origin = "https://rotich4499.github.io";
@@ -52,6 +54,7 @@ export async function renderPages(assets: Assets) {
     { route: "/contact", module: Contact },
     { route: "/learn/siesta", module: CourseHome },
     { route: "/learn/siesta/downloads", module: Downloads },
+    ...tutorials.map(({ slug }) => ({ route: "/learn/tutorials/" + slug, module: Tutorial, slug })),
     ...course.lessons.map(lesson => ({ route: "/learn/siesta/" + lesson.slug, module: Lesson, slug: lesson.slug })),
   ];
   const pages = [];
@@ -61,7 +64,7 @@ export async function renderPages(assets: Assets) {
     const metadata = module.generateMetadata ? await module.generateMetadata(props) : module.metadata ?? {};
     const learning = entry.route.startsWith("/learn/");
     const baseTitle = metadata.title ?? siteMetadata.title;
-    const title = learning ? String(baseTitle) + " | Learn SIESTA · Charles Rotich" : String(baseTitle);
+    const title = learning ? String(baseTitle) + (entry.route.startsWith("/learn/tutorials/") ? " | Charles Rotich" : " | Learn SIESTA · Charles Rotich") : String(baseTitle);
     const description = String(metadata.description ?? (learning ? learningMetadata.description : siteMetadata.description));
     const page = await module.default(props);
     const content = learning ? <LearnLayout>{page}</LearnLayout> : page;

@@ -58,6 +58,18 @@
       "title": "Files & downloads | Learn SIESTA · Charles Rotich"
     },
     {
+      "route": "/learn/tutorials/timn2o4-band-structure-dos",
+      "title": "TiMn₂O₄ band structure, band gap and DOS | Charles Rotich"
+    },
+    {
+      "route": "/learn/tutorials/quantum-espresso-compilation",
+      "title": "Compile Quantum ESPRESSO 7.6 on Ubuntu | Charles Rotich"
+    },
+    {
+      "route": "/learn/tutorials/abinit-compilation",
+      "title": "Compile ABINIT 10.8.3 on Ubuntu | Charles Rotich"
+    },
+    {
       "route": "/learn/siesta/start-here",
       "title": "Start here | Learn SIESTA · Charles Rotich"
     },
