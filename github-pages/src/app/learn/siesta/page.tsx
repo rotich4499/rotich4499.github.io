@@ -13,6 +13,7 @@ export default function CourseHome() {
         <h1>From installation<br />to your <em>first calculation.</em></h1>
         <p>Learn SIESTA through silicon diamond: build the code, understand an input, run SCF, test convergence, and check a relaxed structure.</p>
         <div className="course-actions"><a className="learning-primary" href="/learn/siesta/start-here"><BookOpen size={18} /> Start the course</a><a className="learning-secondary" href="/learn/siesta/downloads"><Download size={18} /> Get the files</a><a className="learning-secondary" href={course.repository} target="_blank" rel="noreferrer">View on GitHub</a></div>
+        <p><a href="/siesta/">SIESTA 5.4.2 installation guide and examples</a></p>
         <p className="course-author">By Charles Kipchumba Rotich · Updated {course.updated}</p>
       </div>
       <div className="course-sample"><div className="course-sample-bar"><Terminal size={17} /><span>Silicon · PBEsol · DZP</span></div>

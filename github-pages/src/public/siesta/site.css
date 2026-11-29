@@ -1,0 +1,42 @@
+div.contents,
+div.header .headertitle {
+  box-sizing: border-box;
+  max-width: 78ch;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2.5rem);
+}
+
+div.contents {
+  padding-block: 1rem 3rem;
+  font-size: 1rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+div.contents h1,
+div.contents h2,
+div.contents h3 {
+  margin-block-start: 1.5em;
+  line-height: 1.25;
+}
+
+div.contents div.fragment {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-x: auto;
+  padding: .75rem;
+}
+
+div.contents div.fragment .line {
+  overflow-wrap: normal;
+}
+
+div.contents a {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+div.contents a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
