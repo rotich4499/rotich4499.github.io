@@ -13,7 +13,6 @@ export default function CourseHome() {
         <h1>From installation<br />to your <em>first calculation.</em></h1>
         <p>Learn SIESTA through silicon diamond: build the code, understand an input, run SCF, test convergence, and check a relaxed structure.</p>
         <div className="course-actions"><a className="learning-primary" href="/learn/siesta/start-here"><BookOpen size={18} /> Start the course</a><a className="learning-secondary" href="/learn/siesta/downloads"><Download size={18} /> Get the files</a><a className="learning-secondary" href={course.repository} target="_blank" rel="noreferrer">View on GitHub</a></div>
-        <p><a href="/siesta/">SIESTA 5.4.2 installation guide and examples</a></p>
         <p className="course-author">By Charles Kipchumba Rotich · Updated {course.updated}</p>
       </div>
       <div className="course-sample"><div className="course-sample-bar"><Terminal size={17} /><span>Silicon · PBEsol · DZP</span></div>
@@ -23,6 +22,9 @@ export default function CourseHome() {
       </div>
     </section>
     <div className="course-facts"><span><BookOpen size={17} /> 8 connected lessons</span><span><Atom size={17} /> Silicon diamond</span><span><Terminal size={17} /> Linux & MPI</span><span><Download size={17} /> Inputs, data & scripts</span></div>
+    <section id="installation" className="course-lessons" aria-labelledby="installation-heading"><div className="course-section-heading"><h2 id="installation-heading">Installation guides</h2></div><div className="course-lesson-grid"><article className="course-lesson-card"><h3><a href="/learn/siesta/installation">SIESTA</a></h3><p>Build and verify SIESTA for the silicon course.</p><a href="/siesta/">Ubuntu 26.04 guide and examples</a></article>
+        <article className="course-lesson-card"><h3><a href="/learn/tutorials/abinit-compilation">ABINIT</a></h3><p>Compile ABINIT 10.8.3 on Ubuntu and resolve common linker issues.</p></article>
+        <article className="course-lesson-card"><h3><a href="/learn/tutorials/quantum-espresso-compilation">Quantum ESPRESSO</a></h3><p>Compile Quantum ESPRESSO 7.6 on Ubuntu and verify PWscf.</p></article></div></section>
     <section className="course-lessons"><div className="course-section-heading"><div><p className="course-small-label">Your learning path</p><h2>Build. Calculate. Understand.</h2></div><p>Follow the sequence, or open the step you need.</p></div>
       <div className="course-lesson-grid">{course.lessons.map((lesson,index)=>
         <a href={`/learn/siesta/${lesson.slug}`} className="course-lesson-card" key={lesson.slug}><div><span className="course-lesson-number">{String(index+1).padStart(2,"0")}</span><span>{lesson.category} · {lesson.readingMinutes} min read</span></div><h3>{lesson.title}</h3><p>{lesson.summary}</p><span className="course-open-label">Open lesson</span></a>
@@ -30,7 +32,7 @@ export default function CourseHome() {
     </section>
     <section id="tutorials" className="course-lessons" aria-labelledby="tutorials-heading">
       <div className="course-section-heading"><h2 id="tutorials-heading">Computational Materials Tutorials</h2></div>
-      <div className="course-lesson-grid">{tutorials.map(({ slug, category, title, summary }) =>
+      <div className="course-lesson-grid">{tutorials.filter(({ slug }) => slug !== "abinit-compilation" && slug !== "quantum-espresso-compilation").map(({ slug, category, title, summary }) =>
         <a href={`/learn/tutorials/${slug}`} className="course-lesson-card" key={slug}>
           <div><span>{category}</span></div><h3>{title}</h3><p>{summary}</p>
         </a>
